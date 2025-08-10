@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Formulario de Producto</title>
+
+</head>
+<body>
+  <h1>Agregar Producto</h1>
+  <form id="productoForm">
+    <label>
+      Nombre del producto:
+      <input type="text" id="nombre" required />
+    </label><br><br>
+
+    <label>
+      Precio:
+      <input type="number" id="precio" required min="0.01" step="0.01" />
+    </label><br><br>
+
+    <label>
+      Categoría:
+      <select id="categoria" required>
+        <option value="Electrónica">Electrónica</option>
+        <option value="Ropa">Ropa</option>
+        <option value="Hogar">Hogar</option>
+      </select>
+    </label><br><br>
+
+    <label>
+      Descripción:
+      <textarea id="descripcion" required></textarea>
+    </label><br><br>
+
+    <label>
+      Cantidad disponible:
+      <input type="number" id="cantidad" required min="0" />
+    </label><br><br>
+
+    <button id="guardarBtn">Guardar</button>
+
+  </form>
+
+  <p><a href="index2.html">Ver productos almacenados</a></p>
+
+   <script src="js/pp.js"></script>
+   
+<body>
+   
+
+
